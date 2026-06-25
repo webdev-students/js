@@ -45,6 +45,7 @@ button {
 button {
   background: linear-gradient(135deg, rgb(12, 100, 177), rgb(71, 14, 94));
   color: white;
+  cursor: pointer;
 }
 .login,
 .signup {
