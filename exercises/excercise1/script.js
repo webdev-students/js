@@ -38,3 +38,9 @@ const loginTrigger = (username, password, msg) => {
     window.alert('Error loggin in!');
   }
 };
+
+// Ignore the mistakes from the user whether the username
+// in small/capital letters
+
+// when the user successfully logs in, the welcome message
+// should capitalize the first word of the username
