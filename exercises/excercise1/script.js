@@ -43,4 +43,4 @@ const loginTrigger = (username, password, msg) => {
 // in small/capital letters
 
 // when the user successfully logs in, the welcome message
-// should capitalize the first word of the username
+// should capitalize the first word of the username4
