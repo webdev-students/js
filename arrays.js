@@ -55,3 +55,21 @@ const greaterThanFive = points.find((n) => n > 5);
 console.log(greaterThanFive);
 
 // print out the index of the number that's greater than 51 in points-array
+const greaterThanFiftyOne = points.findIndex((n) => n > 51);
+console.log(greaterThanFiftyOne);
+
+// some items in the array passing a certain condition
+const greaterThanForty = points.some((n) => n > 40);
+console.log(greaterThanForty);
+
+// all items in the array passing a certain condition
+const greaterThanTwo = points.every((n) => n > 2);
+console.log(greaterThanTwo);
+
+const numbers = [1, 2, 3, 4, 5, 6, 7];
+console.log(numbers);
+
+// map - transforms every element in an array and
+// returns a new array of the same length
+const multiplied = numbers.map((n) => n * 2);
+console.log(multiplied);
