@@ -18,16 +18,19 @@ signupButton.addEventListener('click', () => {
   signupForm.style.display = 'flex';
 });
 
-const loginTrigger = (username, password, msg) => {
-  username = document.getElementById('username').value;
+const loginTrigger = (user, password, msg) => {
+  user = document.getElementById('username').value;
   password = document.getElementById('password').value;
+  const username = user.toLowerCase();
 
   if (username === 'john' && password === 'abcd') {
     loginForm.style.display = 'none';
     signupForm.style.display = 'none';
     infoBox.style.display = 'block';
 
-    welcomeMsg.textContent = `Welcome, ${username}`;
+    let displayName =
+      username.charAt(0).toUpperCase() + username.slice(1).toLowerCase();
+    welcomeMsg.textContent = `Welcome, ${displayName}`;
   } else if (username === 'john' && password !== 'abcd') {
     window.alert('Wrong password');
   } else if (username !== 'john' && password === 'abcd') {
@@ -43,4 +46,4 @@ const loginTrigger = (username, password, msg) => {
 // in small/capital letters
 
 // when the user successfully logs in, the welcome message
-// should capitalize the first word of the username4
+// should capitalize the first word of the username
