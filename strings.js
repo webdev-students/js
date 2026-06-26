@@ -64,5 +64,9 @@ for (const p of print) {
   console.log(p);
 }
 
-// Numbers, Arrays, Objects, The 'this' keyword, classes
-// Error handling, The DOM, JSON, Async JS, Modern JS, The Date object
+const label = 'Momentum';
+const result = label.length;
+const firstLetter = label.charAt(0);
+const secondLetter = label[0];
+
+console.log(secondLetter);
