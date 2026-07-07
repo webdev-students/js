@@ -30,19 +30,24 @@
         font-size: 0.8rem;
       }
     </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div class="user_section">
       <h2>Welcome to JavaScript</h2>
-      <h3 id="welcomeMsg"></h3>
+      <span id="welcomeMsg">
+        <button id="logout">Logout</button>
+      </span>
     </div>
-    <input
-      type="text"
-      id="user"
-      placeholder="What's your name?"
-      autocomplete="off"
-    />
-    <button class="login" onclick="loginAuth()">Login</button>
-    <script src="scripts/auth.js"></script>
+    <div class="login-section">
+      <input
+        type="text"
+        id="user"
+        placeholder="What's your name?"
+        autocomplete="off"
+      />
+      <button class="login">Login</button>
+    </div>
+    <script src="dom.js"></script>
   </body>
 </html>

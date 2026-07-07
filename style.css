@@ -1,0 +1,7 @@
+.displayNone,
+#logout {
+  display: none;
+}
+.displayBlock {
+  display: block;
+}
